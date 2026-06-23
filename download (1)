@@ -1,0 +1,74 @@
+export interface FontItem {
+  name: string;
+  family: string;
+  category: 'sans' | 'serif' | 'mono' | 'display' | 'handwriting';
+}
+
+export const fonts: FontItem[] = [
+  // SANS-SERIF (14)
+  { name: "Inter", family: "Inter", category: "sans" },
+  { name: "Roboto", family: "Roboto", category: "sans" },
+  { name: "Open Sans", family: "Open Sans", category: "sans" },
+  { name: "Lato", family: "Lato", category: "sans" },
+  { name: "Montserrat", family: "Montserrat", category: "sans" },
+  { name: "Poppins", family: "Poppins", category: "sans" },
+  { name: "Source Sans 3", family: "Source Sans 3", category: "sans" },
+  { name: "Raleway", family: "Raleway", category: "sans" },
+  { name: "Nunito", family: "Nunito", category: "sans" },
+  { name: "Ubuntu", family: "Ubuntu", category: "sans" },
+  { name: "Rubik", family: "Rubik", category: "sans" },
+  { name: "Cabin", family: "Cabin", category: "sans" },
+  { name: "Heebo", family: "Heebo", category: "sans" },
+  { name: "Work Sans", family: "Work Sans", category: "sans" },
+
+  // SERIF (12)
+  { name: "Playfair Display", family: "Playfair Display", category: "serif" },
+  { name: "Merriweather", family: "Merriweather", category: "serif" },
+  { name: "Lora", family: "Lora", category: "serif" },
+  { name: "PT Serif", family: "PT Serif", category: "serif" },
+  { name: "EB Garamond", family: "EB Garamond", category: "serif" },
+  { name: "Cinzel", family: "Cinzel", category: "serif" },
+  { name: "Noto Serif", family: "Noto Serif", category: "serif" },
+  { name: "Cormorant Garamond", family: "Cormorant Garamond", category: "serif" },
+  { name: "Cardo", family: "Cardo", category: "serif" },
+  { name: "Fraunces", family: "Fraunces", category: "serif" },
+  { name: "Prata", family: "Prata", category: "serif" },
+  { name: "Newsreader", family: "Newsreader", category: "serif" },
+
+  // MONOSPACE (12)
+  { name: "JetBrains Mono", family: "JetBrains Mono", category: "mono" },
+  { name: "Fira Code", family: "Fira Code", category: "mono" },
+  { name: "Source Code Pro", family: "Source Code Pro", category: "mono" },
+  { name: "Inconsolata", family: "Inconsolata", category: "mono" },
+  { name: "Space Mono", family: "Space Mono", category: "mono" },
+  { name: "Roboto Mono", family: "Roboto Mono", category: "mono" },
+  { name: "IBM Plex Mono", family: "IBM Plex Mono", category: "mono" },
+  { name: "DM Mono", family: "DM Mono", category: "mono" },
+  { name: "Cutive Mono", family: "Cutive Mono", category: "mono" },
+  { name: "Nova Mono", family: "Nova Mono", category: "mono" },
+  { name: "Courier Prime", family: "Courier Prime", category: "mono" },
+  { name: "Major Mono Display", family: "Major Mono Display", category: "mono" },
+
+  // DISPLAY (12)
+  { name: "Space Grotesk", family: "Space Grotesk", category: "display" },
+  { name: "Outfit", family: "Outfit", category: "display" },
+  { name: "Syne", family: "Syne", category: "display" },
+  { name: "Unbounded", family: "Unbounded", category: "display" },
+  { name: "Cabinet Grotesk", family: "Cabinet Grotesk", category: "display" },
+  { name: "Clash Display", family: "Clash Display", category: "display" },
+  { name: "Righteous", family: "Righteous", category: "display" },
+  { name: "Fredoka", family: "Fredoka", category: "display" },
+  { name: "Comfortaa", family: "Comfortaa", category: "display" },
+  { name: "Lexend", family: "Lexend", category: "display" },
+  { name: "Manrope", family: "Manrope", category: "display" },
+  { name: "Bungee", family: "Bungee", category: "display" },
+
+  // HANDWRITING (6)
+  { name: "Pacifico", family: "Pacifico", category: "handwriting" },
+  { name: "Dancing Script", family: "Dancing Script", category: "handwriting" },
+  { name: "Sacramento", family: "Sacramento", category: "handwriting" },
+  { name: "Great Vibes", family: "Great Vibes", category: "handwriting" },
+  { name: "Shadows Into Light", family: "Shadows Into Light", category: "handwriting" },
+  { name: "Caveat", family: "Caveat", category: "handwriting" }
+];
+export type FontCategory = 'sans' | 'serif' | 'mono' | 'display' | 'handwriting';

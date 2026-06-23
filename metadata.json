@@ -1,0 +1,8 @@
+{
+  "name": "SmartReply-AI",
+  "description": "A highly interactive, AI-powered two-way tone translator for workplace communication. Powered by 9,000 AI Diplomats.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
